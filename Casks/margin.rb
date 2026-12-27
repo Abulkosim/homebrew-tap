@@ -17,6 +17,8 @@ cask "margin" do
 
   app "Margin.app"
 
+  uninstall quit: "com.abulkosim.margin"
+
   zap trash: [
     "~/Library/Application Support/com.abulkosim.margin",
     "~/Library/LaunchAgents/Margin.plist",
