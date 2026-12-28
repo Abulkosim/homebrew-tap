@@ -1,6 +1,6 @@
 cask "weir" do
-  version "0.8.1"
-  sha256 "16da8ccd34dcd9f378f73040c0e0636b9291c010df64458e68da3b6b41b8cbb2"
+  version "0.8.2"
+  sha256 "1612925ba4f36ac7a6814bd3e3b54a0815ffecfb3515dbc0b2789d4d00f0a0ed"
 
   url "https://github.com/Abulkosim/weir/releases/download/v#{version}/Weir_#{version}_universal.dmg"
   name "Weir"
